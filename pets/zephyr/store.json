@@ -1,0 +1,20 @@
+{
+  "id": "zephyr",
+  "name": "Zephyr",
+  "version": "1.0.0",
+  "description": "A nimble jade wind sprite swirling inside emerald slipstreams with glowing rune crescents.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "mythical",
+    "wind",
+    "elemental",
+    "jade"
+  ],
+  "emoji": "🌀"
+}

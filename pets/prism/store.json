@@ -1,0 +1,20 @@
+{
+  "id": "prism",
+  "name": "Prism",
+  "version": "1.0.0",
+  "description": "A levitating faceted glass AI core refracting rotating ultraviolet and electric-blue light.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "cyber",
+    "crystal",
+    "ai",
+    "glass"
+  ],
+  "emoji": "💎"
+}

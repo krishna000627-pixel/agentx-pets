@@ -1,0 +1,20 @@
+{
+  "id": "crit",
+  "name": "Crit",
+  "version": "1.0.0",
+  "description": "A crisp pixel-art neon D20 spirit die that gleams bright gold whenever a task lands cleanly.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "retro",
+    "dice",
+    "rpg",
+    "pixel"
+  ],
+  "emoji": "🎲"
+}

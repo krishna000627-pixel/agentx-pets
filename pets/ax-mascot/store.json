@@ -1,0 +1,21 @@
+{
+  "id": "ax-mascot",
+  "name": "Apex",
+  "version": "1.0.0",
+  "description": "The official AgentX mascot: a floating obsidian prism crowned with cyan and electric-blue AX blades and an orbiting halo.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "mascot",
+    "agentx",
+    "cyber",
+    "prism",
+    "official"
+  ],
+  "emoji": "🔷"
+}

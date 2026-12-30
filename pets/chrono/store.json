@@ -1,0 +1,20 @@
+{
+  "id": "chrono",
+  "name": "Chrono",
+  "version": "1.0.0",
+  "description": "A floating brass-capped cyberpunk hourglass filled with drifting luminous teal sand.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "retro",
+    "object",
+    "time",
+    "cyber"
+  ],
+  "emoji": "⏳"
+}

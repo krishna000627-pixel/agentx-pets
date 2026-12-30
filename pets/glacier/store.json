@@ -1,0 +1,20 @@
+{
+  "id": "glacier",
+  "name": "Glacier",
+  "version": "1.0.0",
+  "description": "A crystalline frost golem floating above orbiting ice shards with a calm aurora heartbeat.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "mythical",
+    "ice",
+    "elemental",
+    "crystal"
+  ],
+  "emoji": "❄️"
+}

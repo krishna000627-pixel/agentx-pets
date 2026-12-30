@@ -1,0 +1,20 @@
+{
+  "id": "ink",
+  "name": "Ink",
+  "version": "1.0.0",
+  "description": "A glossy obsidian liquid-ink drop with electric indigo rim glow and playful satellite bubbles.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "minimal",
+    "abstract",
+    "dark",
+    "liquid"
+  ],
+  "emoji": "🫧"
+}

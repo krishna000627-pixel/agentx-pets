@@ -1,0 +1,20 @@
+{
+  "id": "halo",
+  "name": "Halo",
+  "version": "1.0.0",
+  "description": "A clean minimalist golden halo orbiting a gentle pulsing star-seed core.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "minimal",
+    "abstract",
+    "ring",
+    "light"
+  ],
+  "emoji": "✨"
+}

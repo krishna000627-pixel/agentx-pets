@@ -1,0 +1,20 @@
+{
+  "id": "tempo",
+  "name": "Tempo",
+  "version": "1.0.0",
+  "description": "A floating synthwave cassette deck with spinning tape reels and live bouncing equalizer bars.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "retro",
+    "synthwave",
+    "music",
+    "arcade"
+  ],
+  "emoji": "📼"
+}

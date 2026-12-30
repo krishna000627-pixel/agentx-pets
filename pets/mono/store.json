@@ -1,0 +1,20 @@
+{
+  "id": "mono",
+  "name": "Mono",
+  "version": "1.0.0",
+  "description": "A serene minimalist frosted-glass AI sphere with a silky morphing visor eye and soft ambient halo.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "minimal",
+    "glass",
+    "abstract",
+    "ai"
+  ],
+  "emoji": "⚪"
+}

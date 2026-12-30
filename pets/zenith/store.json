@@ -1,0 +1,20 @@
+{
+  "id": "zenith",
+  "name": "Zenith",
+  "version": "1.0.0",
+  "description": "A tiny golden sun relic circled by counter-spinning astrolabe rings and radiant solar flares.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "mythical",
+    "sun",
+    "relic",
+    "gold"
+  ],
+  "emoji": "☀️"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "wisp",
+  "name": "Wisp",
+  "version": "1.0.0",
+  "description": "A mischievous floating lantern spirit with warm amber flame light and a swaying crimson tassel.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "mythical",
+    "ghost",
+    "lantern",
+    "spirit"
+  ],
+  "emoji": "🏮"
+}

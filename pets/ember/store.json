@@ -1,0 +1,20 @@
+{
+  "id": "ember",
+  "name": "Ember",
+  "version": "1.0.0",
+  "description": "A fiery floating ember sprite with a dancing golden crown, glowing magma core, and crackling sparks.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "mythical",
+    "fire",
+    "elemental",
+    "dragon"
+  ],
+  "emoji": "🔥"
+}

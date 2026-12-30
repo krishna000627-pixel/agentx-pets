@@ -1,0 +1,20 @@
+{
+  "id": "bytefox",
+  "name": "ByteFox",
+  "version": "1.0.0",
+  "description": "A sleek holographic cyber-fox spirit with glowing teal triangular ears and a sweeping neon energy halo.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "cyber",
+    "fox",
+    "neon",
+    "holo"
+  ],
+  "emoji": "🦊"
+}

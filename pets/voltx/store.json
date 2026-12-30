@@ -1,0 +1,20 @@
+{
+  "id": "voltx",
+  "name": "VoltX",
+  "version": "1.0.0",
+  "description": "A crackling plasma hover-drone with twin tilted arc wings and a reactive electric core.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "cyber",
+    "scifi",
+    "drone",
+    "electric"
+  ],
+  "emoji": "⚡"
+}

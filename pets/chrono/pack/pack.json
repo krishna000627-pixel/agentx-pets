@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "id": "chrono",
+  "name": "Chrono",
+  "author": "AgentX",
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/chrono",
+  "description": "A floating brass-capped cyberpunk hourglass filled with drifting luminous teal sand.",
+  "pixelArt": false,
+  "scale": 2,
+  "canvas": {
+    "w": 48,
+    "h": 48
+  },
+  "anchor": {
+    "x": 24.0,
+    "baseline": 42.5
+  },
+  "contentBox": {
+    "x": 8.0,
+    "y": 7.0,
+    "w": 32.0,
+    "h": 35.5
+  },
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 8,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 220
+        },
+        {
+          "i": 1,
+          "ms": 220
+        },
+        {
+          "i": 2,
+          "ms": 220
+        },
+        {
+          "i": 3,
+          "ms": 220
+        },
+        {
+          "i": 4,
+          "ms": 220
+        },
+        {
+          "i": 5,
+          "ms": 220
+        },
+        {
+          "i": 6,
+          "ms": 220
+        },
+        {
+          "i": 7,
+          "ms": 220
+        }
+      ]
+    },
+    "thinking": {
+      "sheet": "thinking.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 6,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 180
+        },
+        {
+          "i": 1,
+          "ms": 180
+        },
+        {
+          "i": 2,
+          "ms": 180
+        },
+        {
+          "i": 3,
+          "ms": 180
+        },
+        {
+          "i": 4,
+          "ms": 180
+        },
+        {
+          "i": 5,
+          "ms": 180
+        }
+      ]
+    },
+    "working": {
+      "sheet": "working.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 6,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 120
+        },
+        {
+          "i": 1,
+          "ms": 120
+        },
+        {
+          "i": 2,
+          "ms": 120
+        },
+        {
+          "i": 3,
+          "ms": 120
+        },
+        {
+          "i": 4,
+          "ms": 120
+        },
+        {
+          "i": 5,
+          "ms": 120
+        }
+      ]
+    },
+    "attention": {
+      "sheet": "attention.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 6,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 110
+        },
+        {
+          "i": 1,
+          "ms": 110
+        },
+        {
+          "i": 2,
+          "ms": 110
+        },
+        {
+          "i": 3,
+          "ms": 110
+        },
+        {
+          "i": 4,
+          "ms": 110
+        },
+        {
+          "i": 5,
+          "ms": 110
+        }
+      ]
+    },
+    "error": {
+      "sheet": "error.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 4,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 100
+        },
+        {
+          "i": 1,
+          "ms": 100
+        },
+        {
+          "i": 2,
+          "ms": 100
+        },
+        {
+          "i": 3,
+          "ms": 100
+        }
+      ]
+    },
+    "sleeping": {
+      "sheet": "sleeping.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 6,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": true,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 320
+        },
+        {
+          "i": 1,
+          "ms": 320
+        },
+        {
+          "i": 2,
+          "ms": 320
+        },
+        {
+          "i": 3,
+          "ms": 320
+        },
+        {
+          "i": 4,
+          "ms": 320
+        },
+        {
+          "i": 5,
+          "ms": 320
+        }
+      ]
+    },
+    "whip": {
+      "sheet": "whip.png",
+      "frameW": 96,
+      "frameH": 96,
+      "cols": 6,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "loop": false,
+      "frames": [
+        {
+          "i": 0,
+          "ms": 90
+        },
+        {
+          "i": 1,
+          "ms": 90
+        },
+        {
+          "i": 2,
+          "ms": 90
+        },
+        {
+          "i": 3,
+          "ms": 90
+        },
+        {
+          "i": 4,
+          "ms": 90
+        },
+        {
+          "i": 5,
+          "ms": 90
+        }
+      ]
+    }
+  },
+  "states": {
+    "idle": [
+      "idle"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "working": [
+      "working"
+    ],
+    "attention": [
+      "attention"
+    ],
+    "error": [
+      "error"
+    ],
+    "sleeping": [
+      "sleeping"
+    ]
+  },
+  "reactions": {
+    "tapLeft": "attention",
+    "tapRight": "attention",
+    "tickle": "working",
+    "annoyed": "whip"
+  },
+  "agentx": {
+    "version": 1,
+    "emoji": "⏳",
+    "tag": "Cyber hourglass keeper",
+    "about": "A floating brass-capped cyberpunk hourglass filled with drifting luminous teal sand.",
+    "treat": "⌛",
+    "special": {
+      "name": "Time Warp",
+      "emoji": "🌀",
+      "anim": "attention",
+      "line": "Time Warp!"
+    },
+    "moves": {
+      "dance": "working",
+      "special": "attention",
+      "happy": "attention",
+      "surprised": "whip",
+      "angry": "error",
+      "whip": "whip"
+    },
+    "lines": {
+      "hello": [
+        "Chrono online! ⏳"
+      ],
+      "name": [
+        "I am Chrono ⏳"
+      ],
+      "work": [
+        "Locked in!",
+        "Executing…"
+      ],
+      "done": [
+        "Clean finish!",
+        "All green!"
+      ],
+      "error": [
+        "Hit a snag!",
+        "Checking logs…"
+      ],
+      "whip": [
+        "WHOA—back to work!",
+        "Zapped! Going full speed!",
+        "Aye aye, locking in!"
+      ]
+    },
+    "motion": {
+      "bob": 0.25,
+      "breathe": 0.15,
+      "squash": 0.55,
+      "tilt": 0.65,
+      "spin": false,
+      "shadow": 0.0,
+      "size": 1.0
+    },
+    "looks": [
+      {
+        "name": "Hyper",
+        "hue": 18,
+        "sat": 1.25,
+        "bright": 0.05,
+        "contrast": 1.08
+      },
+      {
+        "name": "Stealth",
+        "hue": 210,
+        "sat": 0.72,
+        "bright": -0.06,
+        "contrast": 1.12
+      }
+    ]
+  }
+}

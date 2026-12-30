@@ -3,322 +3,948 @@
   "format_version": 1,
   "repository": "krishna000627-pixel/agentx-pets",
   "name": "AgentX Pets",
-  "description": "Pets for AgentX.",
+  "description": "Pets for AgentX, made by the community.",
   "pets": [
     {
-      "id": "capy",
-      "name": "Capy",
+      "id": "ax-mascot",
+      "name": "Apex",
       "version": "1.0.0",
-      "description": "A very calm capybara with sleepy, content eyes. Nothing rattles it: it types slowly, finishes everything, and relaxes in a steaming little hot-spring tub with a towel on its head.",
+      "description": "The official AgentX mascot: a floating obsidian prism crowned with cyan and electric-blue AX blades and an orbiting halo.",
       "authors": [
         {
           "name": "AgentX",
-          "github": "SantoshKurmi"
+          "github": "krishna000627-pixel"
         }
       ],
       "license": "CC-BY-4.0",
       "tags": [
-        "capybara",
-        "calm",
-        "cute",
-        "chill",
-        "animal"
+        "mascot",
+        "agentx",
+        "cyber",
+        "prism",
+        "official"
       ],
-      "emoji": "🦫",
-      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/capy",
+      "emoji": "🔷",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/ax-mascot",
       "min_app": "",
       "pixel_art": false,
-      "animations": 22,
-      "frames": 224,
+      "animations": 7,
+      "frames": 42,
       "states": [
         "idle",
         "thinking",
         "working",
-        "juggling",
-        "sweeping",
-        "notification",
         "attention",
         "error",
-        "sleeping",
-        "waking"
+        "sleeping"
       ],
       "reactions": [
         "tapLeft",
         "tapRight",
         "tickle",
-        "annoyed",
-        "drag"
+        "annoyed"
       ],
-      "preview": "pets/capy/preview.png",
-      "preview_sha256": "e55f105ecf883465f9b17b61878b4a0ef9adc435b55a507e8dd2bfcd02ea2946",
-      "preview_commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "zip": "dist/capy.zip",
-      "size": 1654753,
-      "sha256": "adc840feb4c0c7801d6fe2b64fca143c24a2879165c45524d8443f33643323aa",
-      "commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "updated": "2026-12-03T20:21:26+05:45"
+      "preview": "pets/ax-mascot/preview.png",
+      "preview_sha256": "8820b1fc36b9190c78473d8191d15292bedd0347b0e8eb5df4259d4b30e9b100",
+      "preview_commit": "",
+      "zip": "dist/ax-mascot.zip",
+      "size": 96675,
+      "sha256": "95f880ecbea795e1ac4b1534acad49b5eb86b09bd244e4c2d740cd70721aad1a",
+      "commit": "",
+      "updated": ""
     },
     {
-      "id": "hoot",
-      "name": "Hoot",
+      "id": "bleep",
+      "name": "Bleep",
       "version": "1.0.0",
-      "description": "A small scholarly owl in round glasses. Reads every line, takes notes and reviews your code, then spins its head all the way round when it's proud of the work.",
+      "description": "A chunky retro CRT monitor with expressive phosphor green pixel faces and twitching antennae.",
       "authors": [
         {
           "name": "AgentX",
-          "github": "SantoshKurmi"
+          "github": "krishna000627-pixel"
         }
       ],
       "license": "CC-BY-4.0",
       "tags": [
-        "owl",
-        "bird",
-        "cute",
-        "scholar",
-        "glasses"
+        "retro",
+        "arcade",
+        "pixel",
+        "crt"
       ],
-      "emoji": "🦉",
-      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/hoot",
+      "emoji": "📺",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/bleep",
       "min_app": "",
-      "pixel_art": false,
-      "animations": 22,
-      "frames": 224,
+      "pixel_art": true,
+      "animations": 7,
+      "frames": 42,
       "states": [
         "idle",
         "thinking",
         "working",
-        "juggling",
-        "sweeping",
-        "notification",
         "attention",
         "error",
-        "sleeping",
-        "waking"
+        "sleeping"
       ],
       "reactions": [
         "tapLeft",
         "tapRight",
         "tickle",
-        "annoyed",
-        "drag"
+        "annoyed"
       ],
-      "preview": "pets/hoot/preview.png",
-      "preview_sha256": "fa2ef5b4dfbaee7300bd314bac1ba231dc171756603894a79da0197cf591e2cf",
-      "preview_commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "zip": "dist/hoot.zip",
-      "size": 1975579,
-      "sha256": "e92d625a199badb950ac72db701cb6811117e2a8a6de1589f25825e1cbc97147",
-      "commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "updated": "2026-12-03T20:21:26+05:45"
+      "preview": "pets/bleep/preview.png",
+      "preview_sha256": "0e8888ffde058c7f66b641b78c819d999956e5290883ed9ac3e13919dcc55825",
+      "preview_commit": "",
+      "zip": "dist/bleep.zip",
+      "size": 6386,
+      "sha256": "6ae8fee712279eff9c98cfc131687691e698074cb8cd227a983b43d62d5f7281",
+      "commit": "",
+      "updated": ""
     },
     {
-      "id": "inky",
-      "name": "Inky",
+      "id": "bytefox",
+      "name": "ByteFox",
       "version": "1.0.0",
-      "description": "A small, friendly octopus with freckles who codes with many arms at once, juggles tiny screens and puffs a cute ink cloud when it's excited. Loves shrimp!",
+      "description": "A sleek holographic cyber-fox spirit with glowing teal triangular ears and a sweeping neon energy halo.",
       "authors": [
         {
           "name": "AgentX",
-          "github": "SantoshKurmi"
+          "github": "krishna000627-pixel"
         }
       ],
       "license": "CC-BY-4.0",
       "tags": [
-        "octopus",
-        "sea",
-        "cute",
-        "coding"
+        "cyber",
+        "fox",
+        "neon",
+        "holo"
       ],
-      "emoji": "🐙",
-      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/inky",
+      "emoji": "🦊",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/bytefox",
       "min_app": "",
       "pixel_art": false,
-      "animations": 22,
-      "frames": 204,
+      "animations": 7,
+      "frames": 42,
       "states": [
         "idle",
         "thinking",
         "working",
-        "juggling",
-        "sweeping",
-        "notification",
         "attention",
         "error",
-        "sleeping",
-        "waking"
+        "sleeping"
       ],
       "reactions": [
         "tapLeft",
         "tapRight",
         "tickle",
-        "annoyed",
-        "drag"
+        "annoyed"
       ],
-      "preview": "pets/inky/preview.png",
-      "preview_sha256": "3448a3329e21b60166ce3c8be9e343d340d3c0b1de62f0406bddf82480b2396f",
-      "preview_commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "zip": "dist/inky.zip",
-      "size": 2296148,
-      "sha256": "15829a86e89e78a97d7015812e81f29b0259e19efb25e44c63a58b280753f131",
-      "commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "updated": "2026-12-03T20:21:26+05:45"
+      "preview": "pets/bytefox/preview.png",
+      "preview_sha256": "6d212dd8b81f4d81fd40494bbb011edc9557af9205592da1f9a0cc50bd3b4ca5",
+      "preview_commit": "",
+      "zip": "dist/bytefox.zip",
+      "size": 100405,
+      "sha256": "b2f6a465836cbfce64cf744fedb269b6e61b23f34ed184e51eed50ea1bf1e7f1",
+      "commit": "",
+      "updated": ""
     },
     {
-      "id": "nibble",
-      "name": "Nibble",
+      "id": "chrono",
+      "name": "Chrono",
       "version": "1.0.0",
-      "description": "An energetic golden hamster with chubby cheeks that puff up when stuffed. Always busy, always nibbling, and happiest when sprinting in its tiny wheel.",
+      "description": "A floating brass-capped cyberpunk hourglass filled with drifting luminous teal sand.",
       "authors": [
         {
           "name": "AgentX",
-          "github": "SantoshKurmi"
+          "github": "krishna000627-pixel"
         }
       ],
       "license": "CC-BY-4.0",
       "tags": [
-        "hamster",
-        "cute",
-        "energetic",
-        "rodent",
-        "animal"
+        "retro",
+        "object",
+        "time",
+        "cyber"
       ],
-      "emoji": "🐹",
-      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/nibble",
+      "emoji": "⏳",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/chrono",
       "min_app": "",
       "pixel_art": false,
-      "animations": 22,
-      "frames": 224,
+      "animations": 7,
+      "frames": 42,
       "states": [
         "idle",
         "thinking",
         "working",
-        "juggling",
-        "sweeping",
-        "notification",
         "attention",
         "error",
-        "sleeping",
-        "waking"
+        "sleeping"
       ],
       "reactions": [
         "tapLeft",
         "tapRight",
         "tickle",
-        "annoyed",
-        "drag"
+        "annoyed"
       ],
-      "preview": "pets/nibble/preview.png",
-      "preview_sha256": "bdb442112be159605a125844d617fa1f20837606052a0bdbcdd250aedfd989e4",
-      "preview_commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "zip": "dist/nibble.zip",
-      "size": 1784831,
-      "sha256": "8808ccb939858483be5469aeffb294336b7fdcbf741ee78dd4ae4330b82beca3",
-      "commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "updated": "2026-12-03T20:21:26+05:45"
+      "preview": "pets/chrono/preview.png",
+      "preview_sha256": "ac0dc2a5214872fffcd9d55d0ea8e295217b13596c0fdef00c70d4936a087df1",
+      "preview_commit": "",
+      "zip": "dist/chrono.zip",
+      "size": 77056,
+      "sha256": "6c16a2ca4d072eda261c623980f0ac164820b08036397d13e4e1454aca52315c",
+      "commit": "",
+      "updated": ""
     },
     {
-      "id": "pip",
-      "name": "Pip",
+      "id": "crit",
+      "name": "Crit",
       "version": "1.0.0",
-      "description": "A round, fluffy penguin chick that waddles across your screen, types with tiny flippers and does a belly slide when it's happy. Feed it a fish!",
+      "description": "A crisp pixel-art neon D20 spirit die that gleams bright gold whenever a task lands cleanly.",
       "authors": [
         {
           "name": "AgentX",
-          "github": "SantoshKurmi"
+          "github": "krishna000627-pixel"
         }
       ],
       "license": "CC-BY-4.0",
       "tags": [
-        "penguin",
-        "bird",
-        "cute",
-        "winter"
+        "retro",
+        "dice",
+        "rpg",
+        "pixel"
       ],
-      "emoji": "🐧",
-      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/pip",
+      "emoji": "🎲",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/crit",
       "min_app": "",
-      "pixel_art": false,
-      "animations": 22,
-      "frames": 206,
+      "pixel_art": true,
+      "animations": 7,
+      "frames": 42,
       "states": [
         "idle",
         "thinking",
         "working",
-        "juggling",
-        "sweeping",
-        "notification",
         "attention",
         "error",
-        "sleeping",
-        "waking"
+        "sleeping"
       ],
       "reactions": [
         "tapLeft",
         "tapRight",
         "tickle",
-        "annoyed",
-        "drag"
+        "annoyed"
       ],
-      "preview": "pets/pip/preview.png",
-      "preview_sha256": "371b96a096b0a2658d6ff0d1a0c9f6319b07c88e2a97d5c08e06dc6565a7ea05",
-      "preview_commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "zip": "dist/pip.zip",
-      "size": 1978688,
-      "sha256": "3e52d46b9991329e829a4dcbe8a44691d0da0cabaddc0620542ba79431843ca2",
-      "commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "updated": "2026-12-03T20:21:26+05:45"
+      "preview": "pets/crit/preview.png",
+      "preview_sha256": "fb2ef4599226aaf625ddf9be3d16dccbc99accda4ffea9db274c91c821a0549d",
+      "preview_commit": "",
+      "zip": "dist/crit.zip",
+      "size": 6647,
+      "sha256": "8fb57c744bcbbeca3321052f5e1af0cecd9c01669b741429a0e14bc217716ffe",
+      "commit": "",
+      "updated": ""
     },
     {
-      "id": "sprout",
-      "name": "Sprout",
+      "id": "ember",
+      "name": "Ember",
       "version": "1.0.0",
-      "description": "A little seedling living in a terracotta pot. Its two leaves show how it feels: perky when happy, folded when sleepy, wilted when something breaks. Water it and watch it bloom!",
+      "description": "A fiery floating ember sprite with a dancing golden crown, glowing magma core, and crackling sparks.",
       "authors": [
         {
           "name": "AgentX",
-          "github": "SantoshKurmi"
+          "github": "krishna000627-pixel"
         }
       ],
       "license": "CC-BY-4.0",
       "tags": [
-        "plant",
-        "garden",
-        "cute",
-        "pot"
+        "mythical",
+        "fire",
+        "elemental",
+        "dragon"
       ],
-      "emoji": "🌱",
-      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/sprout",
+      "emoji": "🔥",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/ember",
       "min_app": "",
       "pixel_art": false,
-      "animations": 22,
-      "frames": 206,
+      "animations": 7,
+      "frames": 42,
       "states": [
         "idle",
         "thinking",
         "working",
-        "juggling",
-        "sweeping",
-        "notification",
         "attention",
         "error",
-        "sleeping",
-        "waking"
+        "sleeping"
       ],
       "reactions": [
         "tapLeft",
         "tapRight",
         "tickle",
-        "annoyed",
-        "drag"
+        "annoyed"
       ],
-      "preview": "pets/sprout/preview.png",
-      "preview_sha256": "4f9ed10bd0a16fe7f779211fe1b2ce40303d63e25d11c1eb12c6dfb5327d7c18",
-      "preview_commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "zip": "dist/sprout.zip",
-      "size": 2133967,
-      "sha256": "68e1739dbda746c63f29be078acb05a23866c6c30286473140c6d75938aba929",
-      "commit": "d28c9c08e78e5f8808d59368508af57b5c3eccfc",
-      "updated": "2026-12-03T20:21:26+05:45"
+      "preview": "pets/ember/preview.png",
+      "preview_sha256": "bbfbddabe5d5ba58d0cf26120d8a38a3035438453523adf2934b995726c3f022",
+      "preview_commit": "",
+      "zip": "dist/ember.zip",
+      "size": 79938,
+      "sha256": "80032fb8f74c16588ce18c8c83eb2aa9f7d79f1b7cc9f59ebe64f153339e8176",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "glacier",
+      "name": "Glacier",
+      "version": "1.0.0",
+      "description": "A crystalline frost golem floating above orbiting ice shards with a calm aurora heartbeat.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "mythical",
+        "ice",
+        "elemental",
+        "crystal"
+      ],
+      "emoji": "❄️",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/glacier",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/glacier/preview.png",
+      "preview_sha256": "18364ebed74ba299d71857954177a15e527e5ef377cd4b94c906bd34a75ecc1e",
+      "preview_commit": "",
+      "zip": "dist/glacier.zip",
+      "size": 86443,
+      "sha256": "4fcea923f3e280462222716eac3bba3f390c8153272168c7f74765ab2919c8f4",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "glyph",
+      "name": "Glyph",
+      "version": "1.0.0",
+      "description": "A rotating geometric origami eye framed by orbiting violet rune dots.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "minimal",
+        "abstract",
+        "eye",
+        "geometry"
+      ],
+      "emoji": "🔮",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/glyph",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/glyph/preview.png",
+      "preview_sha256": "98cbaaa605fbe7d16cf21273853c78c51d7ea7647647c3e455b67b38318ee06c",
+      "preview_commit": "",
+      "zip": "dist/glyph.zip",
+      "size": 80027,
+      "sha256": "f77d9aabc1d99514e4aa18fc7d247e13246944c08e51f039cfa181193d1188aa",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "version": "1.0.0",
+      "description": "A clean minimalist golden halo orbiting a gentle pulsing star-seed core.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "minimal",
+        "abstract",
+        "ring",
+        "light"
+      ],
+      "emoji": "✨",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/halo",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/halo/preview.png",
+      "preview_sha256": "4adf76efa4a45dfb0df95eadfc7127ff524441d6bf793521480ef2c654bda390",
+      "preview_commit": "",
+      "zip": "dist/halo.zip",
+      "size": 84376,
+      "sha256": "5decffd1b6b4240722780e6dd475bcbbf506abbd78eab92ebf3ec3cfa1af6233",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "version": "1.0.0",
+      "description": "A glossy obsidian liquid-ink drop with electric indigo rim glow and playful satellite bubbles.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "minimal",
+        "abstract",
+        "dark",
+        "liquid"
+      ],
+      "emoji": "🫧",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/ink",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/ink/preview.png",
+      "preview_sha256": "94ff06b315d64e34e4f66ba4d104a5f81375bea7abd0fa93dc4e6af1b011b710",
+      "preview_commit": "",
+      "zip": "dist/ink.zip",
+      "size": 83034,
+      "sha256": "f25ccd347c55992fec46345f574ee71d23d13d845a90828e9e5dfbe3c87df3c8",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "kuro",
+      "name": "Kuro",
+      "version": "1.0.0",
+      "description": "A sleek obsidian stealth bot with razor visor eyes, angled antenna fins, and a cool minimalist silhouette.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "cyber",
+        "stealth",
+        "mech",
+        "dark"
+      ],
+      "emoji": "🖤",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/kuro",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/kuro/preview.png",
+      "preview_sha256": "c2537e48e67e50b10420579bcac3a8ccda582a32f7e5fe2b90d98f6fd91a2c83",
+      "preview_commit": "",
+      "zip": "dist/kuro.zip",
+      "size": 70079,
+      "sha256": "b208931cf130fa634ac976cf01bfd25a8df8c9dae16e45ab568ff4fb4a0ae10b",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "mono",
+      "name": "Mono",
+      "version": "1.0.0",
+      "description": "A serene minimalist frosted-glass AI sphere with a silky morphing visor eye and soft ambient halo.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "minimal",
+        "glass",
+        "abstract",
+        "ai"
+      ],
+      "emoji": "⚪",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/mono",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/mono/preview.png",
+      "preview_sha256": "88753b59b1fad9b6650f0a9bd0e8954cd75c8efeb7c4140f3d92ba94a6e69886",
+      "preview_commit": "",
+      "zip": "dist/mono.zip",
+      "size": 84039,
+      "sha256": "00939d06c2789d82c1bb87fbaa29ad163b39a07000e63ee99268691486613923",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "version": "1.0.0",
+      "description": "A gleaming miniature satellite probe with golden solar wings and a pulsing signal beacon.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "scifi",
+        "space",
+        "satellite",
+        "chrome"
+      ],
+      "emoji": "🛰️",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/orbit",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/orbit/preview.png",
+      "preview_sha256": "d5949be44b924dd528ec90ce333e1ae18c4e07aba73dfb98cf632c367824ebbb",
+      "preview_commit": "",
+      "zip": "dist/orbit.zip",
+      "size": 86676,
+      "sha256": "e8d87b759e33fb00b69709e93397681755561aa7b6ebbc54bf46d44b3a92a811",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "prism",
+      "name": "Prism",
+      "version": "1.0.0",
+      "description": "A levitating faceted glass AI core refracting rotating ultraviolet and electric-blue light.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "cyber",
+        "crystal",
+        "ai",
+        "glass"
+      ],
+      "emoji": "💎",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/prism",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/prism/preview.png",
+      "preview_sha256": "6eafd2833ef9f192e143f3240c60832f1bfc2f2c583263a1cc156da2e33ae340",
+      "preview_commit": "",
+      "zip": "dist/prism.zip",
+      "size": 75100,
+      "sha256": "b7ea8b604138bd71761c67002d1b525524cbbdad11ef4102e175a65a03a77d9a",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "tempo",
+      "name": "Tempo",
+      "version": "1.0.0",
+      "description": "A floating synthwave cassette deck with spinning tape reels and live bouncing equalizer bars.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "retro",
+        "synthwave",
+        "music",
+        "arcade"
+      ],
+      "emoji": "📼",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/tempo",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/tempo/preview.png",
+      "preview_sha256": "576cec18a7393322adc934fea79b419513df9ba3387e02b588d7b9ce7f0774f1",
+      "preview_commit": "",
+      "zip": "dist/tempo.zip",
+      "size": 66153,
+      "sha256": "a9ecf92db697fe218e4509d6c004d1a15bbd9b7c98aa1461e3e95122099bfe43",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "voltx",
+      "name": "VoltX",
+      "version": "1.0.0",
+      "description": "A crackling plasma hover-drone with twin tilted arc wings and a reactive electric core.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "cyber",
+        "scifi",
+        "drone",
+        "electric"
+      ],
+      "emoji": "⚡",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/voltx",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/voltx/preview.png",
+      "preview_sha256": "04192117ad451dba418fa3de4082e718aa5a35116f7f01524747d341ae2ca23f",
+      "preview_commit": "",
+      "zip": "dist/voltx.zip",
+      "size": 96473,
+      "sha256": "67c260fde9bedea48da9c497e4a46714a977aa98b2adead84f917891d682c498",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "wisp",
+      "name": "Wisp",
+      "version": "1.0.0",
+      "description": "A mischievous floating lantern spirit with warm amber flame light and a swaying crimson tassel.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "mythical",
+        "ghost",
+        "lantern",
+        "spirit"
+      ],
+      "emoji": "🏮",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/wisp",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/wisp/preview.png",
+      "preview_sha256": "3fd2a40f583568f89cb1a28e541180f873f355aba0f4fb6faf1e1c4b97482979",
+      "preview_commit": "",
+      "zip": "dist/wisp.zip",
+      "size": 74792,
+      "sha256": "4e21b21dab563c43d7042c6d7f6230cffb32017a58f7498f983a788414a4bf43",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "zappy",
+      "name": "Zappy",
+      "version": "1.0.0",
+      "description": "A tiny violet pixel arcade invader bobbing above glowing cyan thrusters with retro blink frames.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "retro",
+        "arcade",
+        "pixel",
+        "alien"
+      ],
+      "emoji": "👾",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/zappy",
+      "min_app": "",
+      "pixel_art": true,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/zappy/preview.png",
+      "preview_sha256": "1ec8e1a1af0c8eb46d2456af53a2346101ec97b04fe581fc03c33fe81bc3a89d",
+      "preview_commit": "",
+      "zip": "dist/zappy.zip",
+      "size": 5599,
+      "sha256": "a019241d8d698deb2eb85445c7a3561cd7d33f91fe6f0d21f05e87137ff5d423",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith",
+      "version": "1.0.0",
+      "description": "A tiny golden sun relic circled by counter-spinning astrolabe rings and radiant solar flares.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "mythical",
+        "sun",
+        "relic",
+        "gold"
+      ],
+      "emoji": "☀️",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/zenith",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/zenith/preview.png",
+      "preview_sha256": "05d7782332030cb80f8eb269db9200e6fe44ff968cf8a180007394fae1d3c021",
+      "preview_commit": "",
+      "zip": "dist/zenith.zip",
+      "size": 104499,
+      "sha256": "cd0168341a8bb22ed81ec8f54424c1f1ceffb165fd228a890535c0ac5ccc1505",
+      "commit": "",
+      "updated": ""
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "version": "1.0.0",
+      "description": "A nimble jade wind sprite swirling inside emerald slipstreams with glowing rune crescents.",
+      "authors": [
+        {
+          "name": "AgentX",
+          "github": "krishna000627-pixel"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "tags": [
+        "mythical",
+        "wind",
+        "elemental",
+        "jade"
+      ],
+      "emoji": "🌀",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/zephyr",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 7,
+      "frames": 42,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "attention",
+        "error",
+        "sleeping"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed"
+      ],
+      "preview": "pets/zephyr/preview.png",
+      "preview_sha256": "b3aca12195cdd0cb2810972f422677fe93ddf86728ac7bcf9331f6da1473a158",
+      "preview_commit": "",
+      "zip": "dist/zephyr.zip",
+      "size": 82339,
+      "sha256": "0466e604f9c4d8e8fa212c87089d833372ebf010a6787d571ea1cccb6aae76d8",
+      "commit": "",
+      "updated": ""
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "orbit",
+  "name": "Orbit",
+  "version": "1.0.0",
+  "description": "A gleaming miniature satellite probe with golden solar wings and a pulsing signal beacon.",
+  "authors": [
+    {
+      "name": "AgentX",
+      "github": "krishna000627-pixel"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "tags": [
+    "scifi",
+    "space",
+    "satellite",
+    "chrome"
+  ],
+  "emoji": "🛰️"
+}
