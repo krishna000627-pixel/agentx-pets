@@ -46,12 +46,12 @@
       ],
       "preview": "pets/ax-mascot/preview.png",
       "preview_sha256": "8820b1fc36b9190c78473d8191d15292bedd0347b0e8eb5df4259d4b30e9b100",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/ax-mascot.zip",
       "size": 96675,
       "sha256": "95f880ecbea795e1ac4b1534acad49b5eb86b09bd244e4c2d740cd70721aad1a",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "bleep",
@@ -93,12 +93,12 @@
       ],
       "preview": "pets/bleep/preview.png",
       "preview_sha256": "0e8888ffde058c7f66b641b78c819d999956e5290883ed9ac3e13919dcc55825",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/bleep.zip",
       "size": 6386,
       "sha256": "6ae8fee712279eff9c98cfc131687691e698074cb8cd227a983b43d62d5f7281",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "bytefox",
@@ -140,12 +140,12 @@
       ],
       "preview": "pets/bytefox/preview.png",
       "preview_sha256": "6d212dd8b81f4d81fd40494bbb011edc9557af9205592da1f9a0cc50bd3b4ca5",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/bytefox.zip",
       "size": 100405,
       "sha256": "b2f6a465836cbfce64cf744fedb269b6e61b23f34ed184e51eed50ea1bf1e7f1",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "chrono",
@@ -187,12 +187,12 @@
       ],
       "preview": "pets/chrono/preview.png",
       "preview_sha256": "ac0dc2a5214872fffcd9d55d0ea8e295217b13596c0fdef00c70d4936a087df1",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/chrono.zip",
       "size": 77056,
       "sha256": "6c16a2ca4d072eda261c623980f0ac164820b08036397d13e4e1454aca52315c",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "crit",
@@ -234,12 +234,12 @@
       ],
       "preview": "pets/crit/preview.png",
       "preview_sha256": "fb2ef4599226aaf625ddf9be3d16dccbc99accda4ffea9db274c91c821a0549d",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/crit.zip",
       "size": 6647,
       "sha256": "8fb57c744bcbbeca3321052f5e1af0cecd9c01669b741429a0e14bc217716ffe",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "ember",
@@ -281,12 +281,12 @@
       ],
       "preview": "pets/ember/preview.png",
       "preview_sha256": "bbfbddabe5d5ba58d0cf26120d8a38a3035438453523adf2934b995726c3f022",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/ember.zip",
       "size": 79938,
       "sha256": "80032fb8f74c16588ce18c8c83eb2aa9f7d79f1b7cc9f59ebe64f153339e8176",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "glacier",
@@ -328,12 +328,12 @@
       ],
       "preview": "pets/glacier/preview.png",
       "preview_sha256": "18364ebed74ba299d71857954177a15e527e5ef377cd4b94c906bd34a75ecc1e",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/glacier.zip",
       "size": 86443,
       "sha256": "4fcea923f3e280462222716eac3bba3f390c8153272168c7f74765ab2919c8f4",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "glyph",
@@ -375,12 +375,12 @@
       ],
       "preview": "pets/glyph/preview.png",
       "preview_sha256": "98cbaaa605fbe7d16cf21273853c78c51d7ea7647647c3e455b67b38318ee06c",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/glyph.zip",
       "size": 80027,
       "sha256": "f77d9aabc1d99514e4aa18fc7d247e13246944c08e51f039cfa181193d1188aa",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "halo",
@@ -422,12 +422,12 @@
       ],
       "preview": "pets/halo/preview.png",
       "preview_sha256": "4adf76efa4a45dfb0df95eadfc7127ff524441d6bf793521480ef2c654bda390",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/halo.zip",
       "size": 84376,
       "sha256": "5decffd1b6b4240722780e6dd475bcbbf506abbd78eab92ebf3ec3cfa1af6233",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "ink",
@@ -469,12 +469,12 @@
       ],
       "preview": "pets/ink/preview.png",
       "preview_sha256": "94ff06b315d64e34e4f66ba4d104a5f81375bea7abd0fa93dc4e6af1b011b710",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/ink.zip",
       "size": 83034,
       "sha256": "f25ccd347c55992fec46345f574ee71d23d13d845a90828e9e5dfbe3c87df3c8",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "kuro",
@@ -516,12 +516,12 @@
       ],
       "preview": "pets/kuro/preview.png",
       "preview_sha256": "c2537e48e67e50b10420579bcac3a8ccda582a32f7e5fe2b90d98f6fd91a2c83",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/kuro.zip",
       "size": 70079,
       "sha256": "b208931cf130fa634ac976cf01bfd25a8df8c9dae16e45ab568ff4fb4a0ae10b",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "mono",
@@ -563,12 +563,12 @@
       ],
       "preview": "pets/mono/preview.png",
       "preview_sha256": "88753b59b1fad9b6650f0a9bd0e8954cd75c8efeb7c4140f3d92ba94a6e69886",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/mono.zip",
       "size": 84039,
       "sha256": "00939d06c2789d82c1bb87fbaa29ad163b39a07000e63ee99268691486613923",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "orbit",
@@ -610,12 +610,12 @@
       ],
       "preview": "pets/orbit/preview.png",
       "preview_sha256": "d5949be44b924dd528ec90ce333e1ae18c4e07aba73dfb98cf632c367824ebbb",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/orbit.zip",
       "size": 86676,
       "sha256": "e8d87b759e33fb00b69709e93397681755561aa7b6ebbc54bf46d44b3a92a811",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "prism",
@@ -657,12 +657,12 @@
       ],
       "preview": "pets/prism/preview.png",
       "preview_sha256": "6eafd2833ef9f192e143f3240c60832f1bfc2f2c583263a1cc156da2e33ae340",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/prism.zip",
       "size": 75100,
       "sha256": "b7ea8b604138bd71761c67002d1b525524cbbdad11ef4102e175a65a03a77d9a",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "tempo",
@@ -704,12 +704,12 @@
       ],
       "preview": "pets/tempo/preview.png",
       "preview_sha256": "576cec18a7393322adc934fea79b419513df9ba3387e02b588d7b9ce7f0774f1",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/tempo.zip",
       "size": 66153,
       "sha256": "a9ecf92db697fe218e4509d6c004d1a15bbd9b7c98aa1461e3e95122099bfe43",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "voltx",
@@ -751,12 +751,12 @@
       ],
       "preview": "pets/voltx/preview.png",
       "preview_sha256": "04192117ad451dba418fa3de4082e718aa5a35116f7f01524747d341ae2ca23f",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/voltx.zip",
       "size": 96473,
       "sha256": "67c260fde9bedea48da9c497e4a46714a977aa98b2adead84f917891d682c498",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "wisp",
@@ -798,12 +798,12 @@
       ],
       "preview": "pets/wisp/preview.png",
       "preview_sha256": "3fd2a40f583568f89cb1a28e541180f873f355aba0f4fb6faf1e1c4b97482979",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/wisp.zip",
       "size": 74792,
       "sha256": "4e21b21dab563c43d7042c6d7f6230cffb32017a58f7498f983a788414a4bf43",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "zappy",
@@ -845,12 +845,12 @@
       ],
       "preview": "pets/zappy/preview.png",
       "preview_sha256": "1ec8e1a1af0c8eb46d2456af53a2346101ec97b04fe581fc03c33fe81bc3a89d",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/zappy.zip",
       "size": 5599,
       "sha256": "a019241d8d698deb2eb85445c7a3561cd7d33f91fe6f0d21f05e87137ff5d423",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "zenith",
@@ -892,12 +892,12 @@
       ],
       "preview": "pets/zenith/preview.png",
       "preview_sha256": "05d7782332030cb80f8eb269db9200e6fe44ff968cf8a180007394fae1d3c021",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/zenith.zip",
       "size": 104499,
       "sha256": "cd0168341a8bb22ed81ec8f54424c1f1ceffb165fd228a890535c0ac5ccc1505",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     },
     {
       "id": "zephyr",
@@ -939,12 +939,12 @@
       ],
       "preview": "pets/zephyr/preview.png",
       "preview_sha256": "b3aca12195cdd0cb2810972f422677fe93ddf86728ac7bcf9331f6da1473a158",
-      "preview_commit": "",
+      "preview_commit": "d308566260e5de779ea71824e26503c43ef629f2",
       "zip": "dist/zephyr.zip",
       "size": 82339,
       "sha256": "0466e604f9c4d8e8fa212c87089d833372ebf010a6787d571ea1cccb6aae76d8",
-      "commit": "",
-      "updated": ""
+      "commit": "d308566260e5de779ea71824e26503c43ef629f2",
+      "updated": "2026-12-30T10:20:16+05:30"
     }
   ]
 }
