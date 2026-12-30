@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "pip",
   "name": "Pip",
-  "author": "AntiGem",
+  "author": "AgentX",
   "license": "CC-BY-4.0",
-  "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/pip",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/pip",
   "description": "A round, fluffy penguin chick that waddles across your screen, types with tiny flippers and does a belly slide when it's happy. Feed it a fish!",
   "pixelArt": false,
   "scale": 3,
@@ -1247,7 +1247,7 @@
       }
     ]
   },
-  "antigem": {
+  "agentx": {
     "emoji": "🐧",
     "tag": "Fluffy penguin chick",
     "about": "A round, fluffy penguin chick who waddles, types with tiny flippers and belly-slides when it's happy.",

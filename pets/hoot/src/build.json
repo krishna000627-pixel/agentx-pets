@@ -42,7 +42,7 @@
   "reactions": {"tapLeft": "tapLeft", "tapRight": "tapRight", "tickle": "tickle", "annoyed": "annoyed", "drag": "drag"},
   "roam": {"anim": "walk", "faces": "right"},
   "idlePool": {"anims": [{"anim": "look", "ms": 2100, "weight": 2}, {"anim": "stretch", "ms": 1440, "weight": 1}]},
-  "antigem": {
+  "agentx": {
     "emoji": "🦉",
     "tag": "A scholarly owl",
     "about": "A small owl in round glasses who reads every line, takes notes and reviews your code.",

@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "inky",
   "name": "Inky",
-  "author": "AntiGem",
+  "author": "AgentX",
   "license": "CC-BY-4.0",
-  "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/inky",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/inky",
   "description": "A small, friendly octopus with freckles who codes with many arms at once, juggles tiny screens and puffs a cute ink cloud when it's excited. Loves shrimp!",
   "pixelArt": false,
   "scale": 3,
@@ -1239,7 +1239,7 @@
       }
     ]
   },
-  "antigem": {
+  "agentx": {
     "emoji": "🐙",
     "tag": "Freckled coding octopus",
     "about": "A small, friendly octopus with freckles who types with many arms at once and juggles tiny screens.",

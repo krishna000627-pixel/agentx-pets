@@ -1,9 +1,9 @@
 {
-  "format": "antigem-pet-index",
+  "format": "agentx-pet-index",
   "format_version": 1,
-  "repository": "SantoshKurmi/antigem_pets",
-  "name": "AntiGem Pets",
-  "description": "Pets for AntiGem, made by the community.",
+  "repository": "krishna000627-pixel/agentx-pets",
+  "name": "AgentX Pets",
+  "description": "Pets for AgentX.",
   "pets": [
     {
       "id": "capy",
@@ -12,7 +12,7 @@
       "description": "A very calm capybara with sleepy, content eyes. Nothing rattles it: it types slowly, finishes everything, and relaxes in a steaming little hot-spring tub with a towel on its head.",
       "authors": [
         {
-          "name": "AntiGem",
+          "name": "AgentX",
           "github": "SantoshKurmi"
         }
       ],
@@ -25,7 +25,7 @@
         "animal"
       ],
       "emoji": "🦫",
-      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/capy",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/capy",
       "min_app": "",
       "pixel_art": false,
       "animations": 22,
@@ -65,7 +65,7 @@
       "description": "A small scholarly owl in round glasses. Reads every line, takes notes and reviews your code, then spins its head all the way round when it's proud of the work.",
       "authors": [
         {
-          "name": "AntiGem",
+          "name": "AgentX",
           "github": "SantoshKurmi"
         }
       ],
@@ -78,7 +78,7 @@
         "glasses"
       ],
       "emoji": "🦉",
-      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/hoot",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/hoot",
       "min_app": "",
       "pixel_art": false,
       "animations": 22,
@@ -118,7 +118,7 @@
       "description": "A small, friendly octopus with freckles who codes with many arms at once, juggles tiny screens and puffs a cute ink cloud when it's excited. Loves shrimp!",
       "authors": [
         {
-          "name": "AntiGem",
+          "name": "AgentX",
           "github": "SantoshKurmi"
         }
       ],
@@ -130,7 +130,7 @@
         "coding"
       ],
       "emoji": "🐙",
-      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/inky",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/inky",
       "min_app": "",
       "pixel_art": false,
       "animations": 22,
@@ -170,7 +170,7 @@
       "description": "An energetic golden hamster with chubby cheeks that puff up when stuffed. Always busy, always nibbling, and happiest when sprinting in its tiny wheel.",
       "authors": [
         {
-          "name": "AntiGem",
+          "name": "AgentX",
           "github": "SantoshKurmi"
         }
       ],
@@ -183,7 +183,7 @@
         "animal"
       ],
       "emoji": "🐹",
-      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/nibble",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/nibble",
       "min_app": "",
       "pixel_art": false,
       "animations": 22,
@@ -223,7 +223,7 @@
       "description": "A round, fluffy penguin chick that waddles across your screen, types with tiny flippers and does a belly slide when it's happy. Feed it a fish!",
       "authors": [
         {
-          "name": "AntiGem",
+          "name": "AgentX",
           "github": "SantoshKurmi"
         }
       ],
@@ -235,7 +235,7 @@
         "winter"
       ],
       "emoji": "🐧",
-      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/pip",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/pip",
       "min_app": "",
       "pixel_art": false,
       "animations": 22,
@@ -275,7 +275,7 @@
       "description": "A little seedling living in a terracotta pot. Its two leaves show how it feels: perky when happy, folded when sleepy, wilted when something breaks. Water it and watch it bloom!",
       "authors": [
         {
-          "name": "AntiGem",
+          "name": "AgentX",
           "github": "SantoshKurmi"
         }
       ],
@@ -287,7 +287,7 @@
         "pot"
       ],
       "emoji": "🌱",
-      "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/sprout",
+      "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/sprout",
       "min_app": "",
       "pixel_art": false,
       "animations": 22,

@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "hoot",
   "name": "Hoot",
-  "author": "AntiGem",
+  "author": "AgentX",
   "license": "CC-BY-4.0",
-  "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/hoot",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/hoot",
   "description": "A small scholarly owl in round glasses. Reads every line, takes notes and reviews your code, then spins its head all the way round when it's proud of the work.",
   "pixelArt": false,
   "scale": 3,
@@ -1319,7 +1319,7 @@
       }
     ]
   },
-  "antigem": {
+  "agentx": {
     "emoji": "🦉",
     "tag": "A scholarly owl",
     "about": "A small owl in round glasses who reads every line, takes notes and reviews your code.",

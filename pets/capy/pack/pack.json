@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "capy",
   "name": "Capy",
-  "author": "AntiGem",
+  "author": "AgentX",
   "license": "CC-BY-4.0",
-  "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/capy",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/capy",
   "description": "A very calm capybara with sleepy, content eyes. Nothing rattles it: it types slowly, finishes everything, and relaxes in a steaming little hot-spring tub with a towel on its head.",
   "pixelArt": false,
   "scale": 3,
@@ -1319,7 +1319,7 @@
       }
     ]
   },
-  "antigem": {
+  "agentx": {
     "emoji": "🦫",
     "tag": "A very calm capybara",
     "about": "A round, sleepy-eyed capybara who stays calm through every build and every bug.",

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "AntiGem pet store entry (pets/<id>/store.json)",
+  "title": "AgentX pet store entry (pets/<id>/store.json)",
   "type": "object",
   "required": ["id", "name", "version", "description", "authors", "license"],
   "properties": {

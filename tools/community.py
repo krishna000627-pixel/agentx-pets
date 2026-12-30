@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Community pets: pets that stay in their maker's GitHub repository. This repository only lists them in index.json,
-pinned to the commit a maintainer reviewed, with the SHA-256 of the download. AntiGem downloads a community pet from
+pinned to the commit a maintainer reviewed, with the SHA-256 of the download. AgentX downloads a community pet from
 the maker's repository at that commit and refuses it when the hash differs, so nothing can change after the review.
 
 A community pet is one file, community/<id>.json:
@@ -24,7 +24,7 @@ community/README.md).
 
 Rules, checked on every pull request (a maintainer then reviews the pet at that commit and merges):
 - The GitHub user who adds community/<id>.json owns it. Only they can change or remove it; "owner" never changes.
-- A pull request from outside the AntiGem team may only touch community files its owner owns, nothing else.
+- A pull request from outside the AgentX team may only touch community files its owner owns, nothing else.
 - An id is used once, by a pet here or a community one; the file name is the id.
 - "repo" is under the owner's account, or an organization the owner is a public member of.
 - The pet passes the same checks as the pets here, and an update raises its version.
@@ -71,7 +71,7 @@ class Fail(Exception):
 # ------------------------------------------------------------------------------------------------ GitHub
 
 def _request(url, limit, accept=None):
-    headers = {'User-Agent': 'antigem-community-check'}
+    headers = {'User-Agent': 'agentx-community-check'}
     if accept:
         headers['Accept'] = accept
     token = os.environ.get('GITHUB_TOKEN')
@@ -225,7 +225,7 @@ def build_entry(d):
                 continue
             total += i.file_size
             if i.file_size > build.SHEET_MAX or total > build.ZIP_MAX:
-                raise Fail('%s.zip unpacks to more than AntiGem allows' % pid)
+                raise Fail('%s.zip unpacks to more than AgentX allows' % pid)
             with z.open(i) as src, open(os.path.join(tmp, 'pack', i.filename), 'wb') as dst:
                 shutil.copyfileobj(src, dst)
         rep = build.Report(pid)
@@ -255,7 +255,7 @@ def build_entry(d):
         'authors': store['authors'],
         'license': store['license'],
         'tags': store.get('tags', []),
-        'emoji': store.get('emoji') or (p.get('antigem') or {}).get('emoji', ''),
+        'emoji': store.get('emoji') or (p.get('agentx') or {}).get('emoji', ''),
         'source': 'https://github.com/%s/tree/%s/%s' % (repo, commit, folder) if folder else 'https://github.com/%s/tree/%s' % (repo, commit),
         'min_app': store.get('min_app', ''),
         'pixel_art': bool(p.get('pixelArt', True)),

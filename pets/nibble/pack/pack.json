@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "nibble",
   "name": "Nibble",
-  "author": "AntiGem",
+  "author": "AgentX",
   "license": "CC-BY-4.0",
-  "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/nibble",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/nibble",
   "description": "An energetic golden hamster with chubby cheeks that puff up when stuffed. Always busy, always nibbling, and happiest when sprinting in its tiny wheel.",
   "pixelArt": false,
   "scale": 3,
@@ -1319,7 +1319,7 @@
       }
     ]
   },
-  "antigem": {
+  "agentx": {
     "emoji": "🐹",
     "tag": "An energetic hamster",
     "about": "A chubby golden hamster who scurries through every task and stuffs its cheeks with sunflower seeds.",

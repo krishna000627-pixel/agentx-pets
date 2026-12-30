@@ -42,7 +42,7 @@
   "reactions": {"tapLeft": "tapLeft", "tapRight": "tapRight", "tickle": "tickle", "annoyed": "annoyed", "drag": "drag"},
   "roam": {"anim": "walk", "faces": "right"},
   "idlePool": {"anims": [{"anim": "look", "ms": 2100, "weight": 2}, {"anim": "stretch", "ms": 1630, "weight": 1}]},
-  "antigem": {
+  "agentx": {
     "emoji": "🐧",
     "tag": "Fluffy penguin chick",
     "about": "A round, fluffy penguin chick who waddles, types with tiny flippers and belly-slides when it's happy.",

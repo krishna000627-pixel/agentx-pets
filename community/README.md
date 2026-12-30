@@ -4,7 +4,7 @@ Made a pet? Keep it in **your own GitHub repository** and list it here. This rep
 points at your pet. The Pet Store (Settings → Pets → Pet Store) shows it with the other pets, with your name, and
 downloads it straight from your repository.
 
-Every listing is pinned to one commit of your repository, and the list keeps the SHA-256 of your pet's zip. AntiGem
+Every listing is pinned to one commit of your repository, and the list keeps the SHA-256 of your pet's zip. AgentX
 refuses a download that differs, so what people get is exactly what was reviewed. Nothing you push later changes it
 until a new version is reviewed and merged.
 

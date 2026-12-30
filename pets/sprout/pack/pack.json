@@ -2,9 +2,9 @@
   "schema": 1,
   "id": "sprout",
   "name": "Sprout",
-  "author": "AntiGem",
+  "author": "AgentX",
   "license": "CC-BY-4.0",
-  "source": "https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/sprout",
+  "source": "https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/sprout",
   "description": "A little seedling living in a terracotta pot. Its two leaves show how it feels: perky when happy, folded when sleepy, wilted when something breaks. Water it and watch it bloom!",
   "pixelArt": false,
   "scale": 3,
@@ -1247,7 +1247,7 @@
       }
     ]
   },
-  "antigem": {
+  "agentx": {
     "emoji": "🌱",
     "tag": "Seedling in a pot",
     "about": "A little seedling living in a terracotta pot whose two leaves show exactly how it feels.",

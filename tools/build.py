@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Checks every pet, makes its store picture and download, and writes index.json (what the AntiGem app's Pet Store reads)
+Checks every pet, makes its store picture and download, and writes index.json (what the AgentX app's Pet Store reads)
 and the pet table in README.md.
 
     python3 tools/build.py            check all pets, then write previews, dist/<id>.zip, index.json and README.md
@@ -29,7 +29,7 @@ PETS = os.path.join(ROOT, 'pets')
 DIST = os.path.join(ROOT, 'dist')
 INDEX = os.path.join(ROOT, 'index.json')
 README = os.path.join(ROOT, 'README.md')
-REPOSITORY = 'SantoshKurmi/antigem_pets'
+REPOSITORY = 'krishna000627-pixel/agentx-pets'
 README_START = '<!-- pets:start -->'
 README_END = '<!-- pets:end -->'
 
@@ -196,7 +196,7 @@ def check_pack(pid, pet, rep):
     def refs(v):
         return [v] if isinstance(v, str) else (v if isinstance(v, list) else [])
     for where, table in (('states', states), ('reactions', p.get('reactions') or {}),
-                         ('antigem.moves', (p.get('antigem') or {}).get('moves') or {})):
+                         ('agentx.moves', (p.get('agentx') or {}).get('moves') or {})):
         for k, v in table.items():
             for n in refs(v):
                 if n not in anims:
@@ -290,7 +290,7 @@ def entry(pid, pet, store, p):
         'authors': store['authors'],
         'license': store['license'],
         'tags': store.get('tags', []),
-        'emoji': store.get('emoji') or (p.get('antigem') or {}).get('emoji', ''),
+        'emoji': store.get('emoji') or (p.get('agentx') or {}).get('emoji', ''),
         'source': store.get('source') or 'https://github.com/%s/tree/main/pets/%s' % (REPOSITORY, pid),
         'min_app': store.get('min_app', ''),
         'pixel_art': bool(p.get('pixelArt', True)),
@@ -398,11 +398,11 @@ def main():
         print('ok      %s %s' % (pid, store.get('version')))
     if index:
         data = {
-            'format': 'antigem-pet-index',
+            'format': 'agentx-pet-index',
             'format_version': 1,
             'repository': REPOSITORY,
-            'name': 'AntiGem Pets',
-            'description': 'Pets for AntiGem, made by the community.',
+            'name': 'AgentX Pets',
+            'description': 'Pets for AgentX, made by the community.',
             'pets': entries,
         }
         with open(INDEX, 'w', encoding='utf-8') as f:

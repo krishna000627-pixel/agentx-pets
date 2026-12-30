@@ -21,7 +21,7 @@ build.json:
   },
   "states": {...}, "reactions": {...}, "roam": {...}, "tiers": {...}, "bonus": {...}, "idlePool": {...},
   "timings": {...}, "hitBoxes": {...}, "sleep": {...}, "contentBox": {...}, "anchor": {...},
-  "antigem": {...}            AntiGem extras: moves, lines, motion, events, looks, emoji, treat, special
+  "agentx": {...}            AgentX extras: moves, lines, motion, events, looks, emoji, treat, special
 }
 Animations named like a state (thinking, working...), a reaction (tapLeft, tapRight, tickle, annoyed, drag), a move
 (dance, eat, special...) or roam/walk are bound to it when build.json doesn't say.
@@ -155,7 +155,7 @@ def main():
     for r in REACTIONS:
         if r not in reactions and r in names:
             reactions[r] = r
-    ext = dict(build.get('antigem') or {})
+    ext = dict(build.get('agentx') or {})
     ext['version'] = 1
     moves = dict(ext.get('moves') or {})
     for m in MOVES:
@@ -181,7 +181,7 @@ def main():
         'name': store.get('name', pid),
         'author': ', '.join(a.get('name', '') for a in store.get('authors', [])) or store.get('author', ''),
         'license': store.get('license', ''),
-        'source': store.get('source', 'https://github.com/SantoshKurmi/antigem_pets/tree/main/pets/' + pid),
+        'source': store.get('source', 'https://github.com/krishna000627-pixel/agentx-pets/tree/main/pets/' + pid),
         'description': store.get('description', ''),
         'pixelArt': bool(build.get('pixel_art', scale == 1)),
         'scale': scale,
@@ -203,7 +203,7 @@ def main():
     for k in ('tiers', 'bonus', 'idlePool', 'timings', 'hitBoxes', 'sleep'):
         if build.get(k):
             pack[k] = build[k]
-    pack['antigem'] = ext
+    pack['agentx'] = ext
     with open(os.path.join(out, 'pack.json'), 'w', encoding='utf-8') as f:
         json.dump(pack, f, ensure_ascii=False, indent=2)
         f.write('\n')
